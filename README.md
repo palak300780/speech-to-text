@@ -36,37 +36,6 @@ speech_to_text_project/
 ├───static/            → CSS & JS
 └───templates/          → HTML (Jinja2)
 ```
-
-## ⚙️ Setup Instructions
-
-### 1. Install Python dependencies
-```bash
-pip install -r requirement.txt
-```
-
-### 2. Install FFmpeg (required by pydub for audio conversion)
-
-- **Windows**: Download from https://ffmpeg.org/download.html, extract, and
-  add the `bin` folder to your system PATH.
-- **macOS**: `brew install ffmpeg`
-- **Linux**: `sudo apt install ffmpeg`
-
-Verify with:
-```bash
-ffmpeg -version
-```
-
-### 3. Run the application
-```bash
-python app.py
-```
-
-Then open **http://localhost:5000** in your browser.
-
-> ⚠️ The Google Web Speech API (used via `recognize_google`) requires an
-> active **internet connection** to transcribe audio — it is free but not
-> unlimited, so avoid extremely high request volumes.
-
 ## 🔑 How It Works
 
 1. **Register/Login** to create your account.
